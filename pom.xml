@@ -16,6 +16,8 @@
 
     <properties>
         <java.version>1.8</java.version>
+        <!-- starszy Lombok nie dziala na nowszych JDK (17+) -->
+        <lombok.version>1.18.30</lombok.version>
     </properties>
 
     <dependencies>
